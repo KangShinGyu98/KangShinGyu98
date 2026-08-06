@@ -11,6 +11,7 @@
 
 - 이메일 : rkdtlseb@naver.com
 - 전화번호 : 010-2688-3997
+- 지식 베이스 (Knowledge Base) : [강신규의 개발 블로그 ](https://omniscient-cross-bcd.notion.site/3b3b4b465582800a9c28fb81dcdd0ec1)
   
 ### SKILL
 
