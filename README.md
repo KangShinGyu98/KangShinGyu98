@@ -34,7 +34,7 @@
 ### 프로젝트
 web development
 - [스킨케어 구매결정 웹사이트 포트폴리오(2026.04.01 ~ 2026.07.30)](https://omniscient-cross-bcd.notion.site/3a0b4b46558280278513e6254efc90e4?pvs=74)
-- [독서토론 웹사이트 포트폴리오(2025.11.25 ~ 2026.03.31)](https://omniscient-cross-bcd.notion.site/bookchat-31ab4b4655828041bc0fe9cb80e7d1a2)
+- [독서토론 웹사이트 포트폴리오(2025.11.25 ~ 2026.01.31)](https://omniscient-cross-bcd.notion.site/bookchat-31ab4b4655828041bc0fe9cb80e7d1a2)
 
 Data Analyst
 - [eCommerce Events History in Cosmetics Shop(2026.02.19 ~ 2026.03.04)](https://omniscient-cross-bcd.notion.site/eCommerce-Events-History-in-Cosmetics-Shop-2026-02-19-2026-03-04-30cb4b46558280ae84f3ec9196f2f7b4?pvs=74)
