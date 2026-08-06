@@ -15,10 +15,9 @@
 ### SKILL
 
 - Language: <img src="https://img.shields.io/badge/java-FC4C02"> <img src="https://img.shields.io/badge/javascript-black?logo=javascript"> <img src="https://img.shields.io/badge/typescript-3178C6?logo=typescript&logoColor=white">
-- Backend: <img src="https://img.shields.io/badge/spring-6DB33F?logo=spring&logoColor=white"> <img src="https://img.shields.io/badge/mysql-4479A1?logo=mysql&logoColor=white">
-- Frontend: <img src="https://img.shields.io/badge/react-0088CC?logo=react&logoColor=white">
+- Backend: <img src="https://img.shields.io/badge/nestjs-E0234E?logo=nestjs&logoColor=white"> <img src="https://img.shields.io/badge/spring-6DB33F?logo=spring&logoColor=white">  <img src="https://img.shields.io/badge/mysql-4479A1?logo=mysql&logoColor=white"> <img src="https://img.shields.io/badge/postgresql-4169E1?logo=postgresql&logoColor=white">
+- Frontend: <img src="https://img.shields.io/badge/react-0088CC?logo=react&logoColor=white"> <img src="https://img.shields.io/badge/next.js-black?logo=next.js&logoColor=white">
 - DevOps: <img src="https://img.shields.io/badge/codeDeploy-FF9900?logo=amazonaws&logoColor=white"> <img src="https://img.shields.io/badge/githubActions-2088FF?logo=githubactions&logoColor=white">
-
 
    
 
