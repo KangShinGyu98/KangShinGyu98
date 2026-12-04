@@ -5,7 +5,7 @@
 - 성균관대학교 졸업
 - 구름 풀스택(React, Spring) 교육과정을 수료
 - 레디코리아(ASP.NET MVC, jQuery, MSSQL, 무역 및 관세환급 솔루션) 1년 4개월 근무 (퇴사)
-- 이력서 [노션링크](https://kangshingyu.notion.site/Front-end-Developer-3f2b4b46558280138c2de722a0f8507e)
+- 이력서 [노션링크](https://kangshingyu.notion.site/Software-Developer-2d2b4b46558280ce8442fe0fa8ac19fc)
 - 팀 ["우때"](https://www.uttae.app/)에서 프론트엔드로 활동중입니다.
   
 ### Contact.
